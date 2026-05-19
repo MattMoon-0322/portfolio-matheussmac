@@ -1,0 +1,1 @@
+document.querySelectorAll('.reveal').forEach(x=>{x.classList.add('active')})

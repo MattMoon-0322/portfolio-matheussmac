@@ -1,0 +1,12 @@
+
+body{font-family:Arial;background:#081a35;color:white;margin:0}
+.hero{text-align:center;padding:80px;background:linear-gradient(#12356d,#081a35)}
+.buttons a{background:#1a407c;color:white;padding:12px;border-radius:25px;text-decoration:none;margin:5px;display:inline-block}
+.card{margin:25px;padding:25px;background:#11294f;border-radius:20px;box-shadow:0 0 15px rgba(0,0,0,.5)}
+.timeline-item{border-left:4px solid #5ca8ff;padding-left:20px;margin:20px}
+.skill{margin:15px}
+.skill div{background:#274e88;border-radius:30px}
+.skill span{display:block;height:20px;background:white;border-radius:30px;animation:grow 2s}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}
+.reveal.active{opacity:1;transform:translateY(0)}
+@keyframes grow{from{width:0}}
